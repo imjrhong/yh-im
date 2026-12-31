@@ -29,6 +29,7 @@
         <button class="nav-button bowel-nav" type="button" data-bowel-open>대장-관장약 안내</button>
         <button class="nav-button carotid-nav" type="button" data-carotid-open>경동맥초음파</button>
         <button class="nav-button thyroid-nav" type="button" data-thyroid-open>갑상선초음파</button>
+        <button class="nav-button abdominal-nav" type="button" data-abdominal-open>복부초음파</button>
       </nav>
     </header>
 
@@ -110,6 +111,10 @@
             <button class="button thyroid-button" type="button" data-thyroid-open>
               <span class="button-icon" aria-hidden="true">◇</span>
               갑상선초음파
+            </button>
+            <button class="button abdominal-button" type="button" data-abdominal-open>
+              <span class="button-icon" aria-hidden="true">◉</span>
+              복부초음파
             </button>
           </div>
           <dl class="quick-facts">
@@ -213,6 +218,19 @@
             <p>갑상선 결절, 낭종, 염증 소견을 확인하고 K-TIRADS로 결절의 위험도를 평가하는 검사입니다.</p>
           </div>
           <button class="button thyroid-button" type="button" data-thyroid-open>
+            안내 보기
+          </button>
+        </div>
+        <div class="checkup-strip abdominal-strip">
+          <div class="checkup-strip-icon abdominal-strip-icon" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div>
+            <p class="eyebrow">Abdominal Ultrasound</p>
+            <h3>복부초음파</h3>
+            <p>간, 담낭·담도, 췌장, 비장, 신장 등 복부 장기의 상태를 살펴보는 검사입니다.</p>
+          </div>
+          <button class="button abdominal-button" type="button" data-abdominal-open>
             안내 보기
           </button>
         </div>
@@ -669,6 +687,35 @@
               결절 크기, 위치, 성장 속도, 가족력, 림프절 소견을 함께 보고 추적검사나 세침흡인검사 여부를 결정합니다.
             </p>
           </section>
+        </div>
+      </div>
+
+      <div class="abdominal-modal" role="dialog" aria-modal="true" aria-labelledby="abdominal-modal-title" hidden>
+        <div class="checkup-modal-backdrop" data-abdominal-close></div>
+        <div class="checkup-modal-panel info-modal-panel" tabindex="-1">
+          <header class="checkup-modal-header">
+            <div>
+              <p class="eyebrow">복부초음파</p>
+              <h2 id="abdominal-modal-title">복부 장기를 살펴보는 초음파 검사</h2>
+            </div>
+            <button class="modal-close" type="button" data-abdominal-close aria-label="복부초음파 안내 닫기">×</button>
+          </header>
+          <div class="info-docs">
+            <section>
+              <h3>검사 목적</h3>
+              <p>
+                초음파를 이용해 간, 담낭·담도, 췌장, 비장, 신장 등 복부 장기의 모양과 상태를 살펴봅니다.
+                복부 증상이나 진료 소견에 따라 검사 범위가 달라질 수 있습니다.
+              </p>
+            </section>
+            <section>
+              <h3>검사 방법</h3>
+              <p>
+                검사 부위에 젤을 바르고 초음파 탐촉자를 움직이며 영상을 확인합니다.
+                검사 전 금식이 필요한 경우가 있으므로 예약 또는 내원 시 안내를 확인해 주세요.
+              </p>
+            </section>
+          </div>
         </div>
       </div>
     </div>

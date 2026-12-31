@@ -52,6 +52,10 @@ const thyroidModal = document.querySelector(".thyroid-modal");
 const thyroidPanel = document.querySelector(".thyroid-modal .checkup-modal-panel");
 const openThyroidButtons = Array.from(document.querySelectorAll("[data-thyroid-open]"));
 const closeThyroidButtons = Array.from(document.querySelectorAll("[data-thyroid-close]"));
+const abdominalModal = document.querySelector(".abdominal-modal");
+const abdominalPanel = document.querySelector(".abdominal-modal .checkup-modal-panel");
+const openAbdominalButtons = Array.from(document.querySelectorAll("[data-abdominal-open]"));
+const closeAbdominalButtons = Array.from(document.querySelectorAll("[data-abdominal-close]"));
 
 function openCheckupModal() {
   if (!checkupModal) return;
@@ -118,6 +122,19 @@ function closeThyroidModal() {
   document.body.classList.remove("modal-open");
 }
 
+function openAbdominalModal() {
+  if (!abdominalModal) return;
+  abdominalModal.hidden = false;
+  document.body.classList.add("modal-open");
+  abdominalPanel?.focus();
+}
+
+function closeAbdominalModal() {
+  if (!abdominalModal) return;
+  abdominalModal.hidden = true;
+  document.body.classList.remove("modal-open");
+}
+
 openCheckupButtons.forEach((button) => {
   button.addEventListener("click", openCheckupModal);
 });
@@ -156,6 +173,14 @@ openThyroidButtons.forEach((button) => {
 
 closeThyroidButtons.forEach((button) => {
   button.addEventListener("click", closeThyroidModal);
+});
+
+openAbdominalButtons.forEach((button) => {
+  button.addEventListener("click", openAbdominalModal);
+});
+
+closeAbdominalButtons.forEach((button) => {
+  button.addEventListener("click", closeAbdominalModal);
 });
 
 checkupLinks.forEach((link) => {
@@ -197,5 +222,8 @@ document.addEventListener("keydown", (event) => {
   }
   if (event.key === "Escape" && thyroidModal && !thyroidModal.hidden) {
     closeThyroidModal();
+  }
+  if (event.key === "Escape" && abdominalModal && !abdominalModal.hidden) {
+    closeAbdominalModal();
   }
 });
