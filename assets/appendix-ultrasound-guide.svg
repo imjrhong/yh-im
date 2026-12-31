@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" role="img" aria-labelledby="title desc">
+  <title id="title">충수초음파 검사 과정 개념도</title>
+  <desc id="desc">오른쪽 아랫배에 탐촉자를 대고 천천히 압박하면서 충수와 주변 조직을 살펴보는 과정을 설명합니다. 실제 초음파 영상이 아닙니다.</desc>
+  <rect width="900" height="480" fill="#f3f8f8"/>
+  <text x="450" y="46" text-anchor="middle" fill="#173c4a" font-family="sans-serif" font-size="26" font-weight="700">충수초음파 검사 과정</text>
+  <text x="450" y="76" text-anchor="middle" fill="#526b75" font-family="sans-serif" font-size="15">진찰 소견에 따라 오른쪽 아랫배의 충수와 주변을 살펴봅니다</text>
+  <rect x="34" y="106" width="398" height="326" rx="18" fill="#fff" stroke="#c6d6d9" stroke-width="2"/>
+  <text x="233" y="139" text-anchor="middle" fill="#31515c" font-family="sans-serif" font-size="19" font-weight="700">검사 위치</text>
+  <path d="M171 176 Q233 155 295 176 L319 216 L305 260 L300 370 Q233 390 166 370 L161 260 L147 216 Z" fill="#f5e3d6" stroke="#b88d77" stroke-width="3"/>
+  <path d="M174 264 Q215 244 237 267 Q218 292 177 287Z" fill="#e8b05e" stroke="#b47e34" stroke-width="3"/>
+  <circle cx="185" cy="279" r="13" fill="#d85e54" stroke="#fff" stroke-width="4"/>
+  <path d="M127 273 L169 279" stroke="#b14d47" stroke-width="3"/>
+  <text x="116" y="251" text-anchor="middle" fill="#7b3b37" font-family="sans-serif" font-size="16" font-weight="700">오른쪽</text>
+  <text x="116" y="272" text-anchor="middle" fill="#7b3b37" font-family="sans-serif" font-size="16" font-weight="700">아랫배</text>
+  <path d="M290 193 L324 216 L306 231 L274 208Z" fill="#617783" stroke="#344d57" stroke-width="3"/>
+  <path d="M298 226 L286 263" stroke="#328c9a" stroke-width="4" stroke-dasharray="7 6"/>
+  <text x="337" y="205" fill="#31515c" font-family="sans-serif" font-size="15">탐촉자</text>
+  <text x="233" y="409" text-anchor="middle" fill="#526b75" font-family="sans-serif" font-size="14">탐촉자로 천천히 눌러 장내 가스를 비켜 봅니다</text>
+  <rect x="468" y="106" width="398" height="326" rx="18" fill="#fff" stroke="#c6d6d9" stroke-width="2"/>
+  <text x="667" y="139" text-anchor="middle" fill="#31515c" font-family="sans-serif" font-size="19" font-weight="700">함께 확인하는 내용</text>
+  <rect x="506" y="160" width="322" height="190" rx="12" fill="#17252d"/>
+  <path d="M530 205 Q610 185 797 202 M530 223 Q628 207 800 220 M530 241 Q625 230 800 244 M530 260 Q620 250 800 265 M530 281 Q610 271 800 287" fill="none" stroke="#73818a" stroke-width="4" opacity=".8"/>
+  <path d="M567 304 C605 283 653 281 692 293 C724 303 755 300 779 286" fill="none" stroke="#f4d57f" stroke-width="13" stroke-linecap="round"/>
+  <path d="M779 286 Q794 279 799 267" fill="none" stroke="#f4d57f" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="646" cy="292" r="29" fill="none" stroke="#66c5cb" stroke-width="3" stroke-dasharray="6 5"/>
+  <text x="642" y="332" text-anchor="middle" fill="#d6e5e9" font-family="sans-serif" font-size="14">충수 모양 · 압박 시 변화 · 주변 조직</text>
+  <text x="667" y="384" text-anchor="middle" fill="#526b75" font-family="sans-serif" font-size="14">그림은 이해를 돕는 개념도이며 실제 영상이 아닙니다.</text>
+  <text x="667" y="407" text-anchor="middle" fill="#526b75" font-family="sans-serif" font-size="14">충수가 잘 보이지 않을 때도 있어 다른 소견과 함께 판단합니다.</text>
+</svg>

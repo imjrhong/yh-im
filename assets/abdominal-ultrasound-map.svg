@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+  <title id="title">복부초음파 주요 장기 위치 개념도</title>
+  <desc id="desc">복부 앞면에서 간과 담낭, 췌장, 비장, 양쪽 신장의 대략적인 위치를 표시합니다.</desc>
+  <rect width="900" height="500" fill="#f3f8f8"/>
+  <text x="450" y="46" text-anchor="middle" fill="#173c4a" font-family="sans-serif" font-size="26" font-weight="700">복부초음파에서 살펴보는 주요 장기</text>
+  <text x="450" y="76" text-anchor="middle" fill="#526b75" font-family="sans-serif" font-size="15">앞에서 본 위치 개념도 · 실제 장기 모양과 검사 범위는 개인마다 다릅니다</text>
+  <path d="M321 113 Q450 88 579 113 L625 168 L598 238 L592 395 Q450 430 308 395 L302 238 L275 168 Z" fill="#fff" stroke="#9bb6bd" stroke-width="4"/>
+  <path d="M334 154 Q383 128 451 146 Q472 165 466 226 Q408 245 335 214 Q318 190 334 154Z" fill="#e69a72" stroke="#b65c42" stroke-width="3"/>
+  <text x="393" y="190" text-anchor="middle" fill="#4a2d25" font-family="sans-serif" font-size="21" font-weight="700">간</text>
+  <path d="M464 205 Q477 215 469 239 Q459 247 454 232 Q451 215 464 205Z" fill="#7cae79" stroke="#46744d" stroke-width="3"/>
+  <text x="489" y="239" fill="#315537" font-family="sans-serif" font-size="17" font-weight="700">담낭</text>
+  <path d="M405 265 Q451 249 496 265 Q481 284 446 286 Q420 285 405 265Z" fill="#e5c46f" stroke="#a58a3d" stroke-width="3"/>
+  <text x="450" y="315" text-anchor="middle" fill="#61501f" font-family="sans-serif" font-size="18" font-weight="700">췌장</text>
+  <path d="M503 165 Q548 157 559 193 Q552 223 520 227 Q507 202 503 165Z" fill="#9e8bb7" stroke="#6b587e" stroke-width="3"/>
+  <text x="535" y="198" text-anchor="middle" fill="#342b3d" font-family="sans-serif" font-size="17" font-weight="700">비장</text>
+  <path d="M344 269 Q369 249 389 267 Q399 288 385 320 Q363 334 346 310 Q337 290 344 269Z" fill="#79aabd" stroke="#47798b" stroke-width="3"/>
+  <path d="M513 269 Q538 249 558 267 Q568 288 554 320 Q532 334 515 310 Q506 290 513 269Z" fill="#79aabd" stroke="#47798b" stroke-width="3"/>
+  <text x="365" y="355" text-anchor="middle" fill="#315c6b" font-family="sans-serif" font-size="17" font-weight="700">오른쪽 신장</text>
+  <text x="535" y="355" text-anchor="middle" fill="#315c6b" font-family="sans-serif" font-size="17" font-weight="700">왼쪽 신장</text>
+  <text x="294" y="182" text-anchor="end" fill="#526b75" font-family="sans-serif" font-size="15">환자 오른쪽</text>
+  <text x="606" y="182" fill="#526b75" font-family="sans-serif" font-size="15">환자 왼쪽</text>
+</svg>

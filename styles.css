@@ -876,6 +876,13 @@ h3 {
   height: auto;
 }
 
+.equipment-visual img {
+  display: block;
+  max-height: 420px;
+  object-fit: contain;
+  background: #e9eef0;
+}
+
 .info-visual figcaption {
   padding: 10px 14px;
   color: #dbe8ee;
